@@ -19,3 +19,9 @@ For any problem or question please don't hesitate to contact me at: <a> giorgio.
 <i> code updated on 21/07/2025 </i>
 
 
+
+## License
+
+The code in this repository (the R scripts and the Shiny app) is released under the [MIT License](LICENSE).
+The tutorial documents in `Tutorial/` (text and figures of the PDF/HTML tutorial) are licensed under
+[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/).
